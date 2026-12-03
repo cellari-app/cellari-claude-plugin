@@ -1,0 +1,23 @@
+{
+  "name": "cellari",
+  "displayName": "Cellari",
+  "version": "0.1.0",
+  "description": "Review winery records, trace wine batches, and prepare cellar updates for approval with Cellari.",
+  "author": {
+    "name": "Cellari",
+    "url": "https://www.cellari.app/en"
+  },
+  "homepage": "https://www.cellari.app/en",
+  "icon": "./icon.png",
+  "supportUrl": "https://www.cellari.app/en/contact",
+  "privacyPolicyUrl": "https://www.cellari.app/en/privacy-policy",
+  "termsOfServiceUrl": "https://www.cellari.app/en/terms-of-use",
+  "keywords": [
+    "winery",
+    "winemaking",
+    "cellar",
+    "traceability"
+  ],
+  "repository": "https://github.com/cellari-app/cellari-claude-plugin",
+  "documentationUrl": "https://github.com/cellari-app/cellari-claude-plugin#connect-your-account"
+}
