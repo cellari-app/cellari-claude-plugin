@@ -1,14 +1,15 @@
 {
   "name": "cellari",
   "displayName": "Cellari",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Review winery records, trace wine batches, and prepare cellar updates for approval with Cellari.",
   "author": {
     "name": "Cellari",
     "url": "https://www.cellari.app/en"
   },
   "homepage": "https://www.cellari.app/en",
-  "icon": "./icon.png",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://www.cellari.app/en/contact",
   "privacyPolicyUrl": "https://www.cellari.app/en/privacy-policy",
   "termsOfServiceUrl": "https://www.cellari.app/en/terms-of-use",
