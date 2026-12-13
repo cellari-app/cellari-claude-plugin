@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "Cellari": {
+    "cellari": {
       "type": "http",
       "url": "https://mcp.cellari.app/mcp"
     }

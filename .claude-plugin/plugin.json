@@ -1,7 +1,7 @@
 {
   "name": "cellari",
   "displayName": "Cellari",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Review winery records, trace wine batches, and prepare cellar updates for approval with Cellari.",
   "author": {
     "name": "Cellari",
